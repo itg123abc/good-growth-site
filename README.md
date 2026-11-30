@@ -6,7 +6,9 @@ V1.6 tightens the hero support copy, keeps the how-it-works card contrast lighte
 
 ## Files
 
-- `index.html` — main page content
+- `index.html` — short pilot landing page (planned pricing; its form feeds the same Netlify list as the contact form)
+- `home.html` — the main home page content
+- `landing.css`, `trial.js` — landing page styles and short-form submission
 - `styles.css` — visual design and responsive layout
 - `script.js` — mobile navigation and footer year
 - `favicon.svg` — browser icon
