@@ -14,7 +14,7 @@ if (trialForm) {
         body: new URLSearchParams(new FormData(trialForm)).toString()
       });
       if (!response.ok) throw new Error('Submission failed');
-      if (typeof gtag === 'function') gtag('event', 'generate_lead', {form_name: 'trial-list'});
+      if (typeof gtag === 'function') gtag('event', 'generate_lead', {form_name: 'good-growth-interest'});
       location.assign('/thank-you.html');
     } catch {
       status.textContent = 'We couldn’t confirm it went through. Please try again or email ian@allgoodgrowth.com. Your details are still here.';
