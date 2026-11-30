@@ -57,19 +57,17 @@
 </section>
 
 <section class="join-band" id="join" aria-labelledby="join-title"><div class="wrap join-short">
-<form class="form trial-form" id="trial-form" name="trial-list" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="trial-list">
-<input type="hidden" name="subject" value="New pilot list signup on allgoodgrowth.com (%{submissionId})">
+<form class="form trial-form" id="trial-form" name="good-growth-interest" method="POST" action="/thank-you.html">
+<input type="hidden" name="form-name" value="good-growth-interest">
+<input type="hidden" name="interest" value="produce">
 <p hidden><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <h2 id="join-title">Join the pilot list</h2>
 <p class="form-lede">Ian will reply by email to set up a short call.</p>
 <div class="fields">
 <label class="field">Your name<input name="name" autocomplete="name" required></label><label class="field">Email address<input type="email" name="email" autocomplete="email" required></label>
 </div>
-<div class="fields">
-<label class="field">Town and state<input name="location" autocomplete="address-level2" required></label><label class="field">Phone <span class="small">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
-</div>
-<label class="field">What do you grow, and on about how many acres? <span class="small">(optional)</span><input name="operation" placeholder="For example: sod, 40 acres"></label>
+<label class="field">Town and state<input name="location" autocomplete="address-level2" required></label>
+<label class="field">What do you grow, and on about how many acres? <span class="small">(optional)</span><input name="details" placeholder="For example: sod, 40 acres"></label>
 <label class="field">Anything you’d like to ask? <span class="small">(optional)</span><textarea name="message" placeholder="A sentence or two is plenty."></textarea></label>
 <label class="check"><input type="checkbox" name="updates" value="yes"><span>Keep me updated about Good Growth’s development and pilot dates.</span></label>
 <button class="button big" type="submit">Join the pilot list</button>
@@ -79,6 +77,6 @@
 </div></section>
 </main><footer><div class="wrap">
 <span>© 2026 Good Growth · North Carolina</span><a href="mailto:ian@allgoodgrowth.com">ian@allgoodgrowth.com</a>
-</div></footer><script src="legacy-links.js"></script><script src="trial.js?v=20261130"></script>
+</div></footer><script src="legacy-links.js"></script><script src="trial.js?v=20261130b"></script>
 </body>
 </html>
