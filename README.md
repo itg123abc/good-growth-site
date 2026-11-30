@@ -6,7 +6,9 @@ V1.6 tightens the hero support copy, keeps the how-it-works card contrast lighte
 
 ## Files
 
-- `index.html` — main page content
+- `index.html` — focused trial landing page (trial list form, planned founding pricing)
+- `overview.html` — the previous home page content (local production, find your fit)
+- `landing.css`, `trial.js` — landing page styles and trial form submission
 - `styles.css` — visual design and responsive layout
 - `script.js` — mobile navigation and footer year
 - `favicon.svg` — browser icon
